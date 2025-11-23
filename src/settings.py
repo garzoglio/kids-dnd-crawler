@@ -1,0 +1,23 @@
+import pygame
+
+# Screen settings
+SCREEN_WIDTH = 800
+SCREEN_HEIGHT = 600
+FPS = 60
+TITLE = "Dungeon Crawler"
+
+# Colors
+BLACK = (0, 0, 0)
+WHITE = (255, 255, 255)
+RED = (255, 0, 0)
+GREEN = (0, 255, 0)
+BLUE = (0, 0, 255)
+YELLOW = (255, 255, 0)
+DARK_GREY = (40, 40, 40)
+
+# Tile settings
+TILESIZE = 32
+GRIDWIDTH = SCREEN_WIDTH / TILESIZE
+GRIDHEIGHT = SCREEN_HEIGHT / TILESIZE
+
+PLAYER_SPEED = 0.15
